@@ -1,0 +1,13 @@
+serial,firmware,battery_v,ambient_temp_c,power_mode,calibration,status,device_status
+10001360,2.0.0,73.0,3.8,Interval,Already Passed,FAIL,Active
+10001427,1.4.0,100.0,22.1,Probe,Already Passed,Need Inspection,Sleeping
+10003314,2.0.0,100.0,4.1,Probe,Already Passed,FAIL,Active
+10000939,,,,,,FAIL,Offline
+10001404,1.4.0,100.0,22.7,Probe,Already Passed,Need Inspection,Sleeping
+10003378,1.4.0,100.0,23.0,Probe,Already Passed,Need Inspection,Sleeping
+10003836,1.4.0,100.0,23.9,Probe,Already Passed,Need Inspection,Sleeping
+10002641,1.4.0,100.0,24.3,Probe,Already Passed,Need Inspection,Sleeping
+10003549,1.4.0,100.0,23.5,Probe,Already Passed,Need Inspection,Sleeping
+10003435,1.4.0,100.0,23.6,Probe,Already Passed,Need Inspection,Sleeping
+10003400,1.4.0,100.0,23.4,Probe,Already Passed,Need Inspection,Sleeping
+10001064,1.4.0,100.0,24.0,Probe,Already Passed,Need Inspection,Sleeping

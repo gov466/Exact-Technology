@@ -1,0 +1,28 @@
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+
+# 1. Open Edge browser
+driver = webdriver.Edge()
+wait = WebDriverWait(driver, 15)
+
+# 2. Go to the AppSheet URL
+url = "https://www.appsheet.com/start/6fccc63e-22e7-44c1-9e7f-1a3948b15612?newUser=true&onboarding=true&platform=desktop#appName=FlexProductionAppv3-222445647&vss=H4sIAAAAAAAAA62OMQvCMBBG_4rcnEFBHLKqg4guFhfjEJMrDbZJSdJqCfnvJlLRVXG8d7zHF6BXeDt4Lq5AT-F9bXEACoFBMbTIgDJYGu2tqRkQBnvejLBCcZ2ssFcigQgEHHIrqgJtk_zZdDGHeCavrkcHNHyfpf9YpiRqr0qFNveynTqjm97ZzODDg0ig6Ty_1Pgcn7wYEyuN6BzKY5r04xS30et7y7XcGZmyJa8dxgcXnKTfjQEAAA==&view=Check%20Device"
+driver.get(url)
+
+# 3. Wait for the device ID element to appear
+device_id_element = wait.until(
+    EC.presence_of_element_located((
+        By.CSS_SELECTOR,
+        "#scroller > div > div > section > div:nth-child(3) > div.SlideshowPage__value.SlideshowPage__value--white-space.undefined > div.ASTappable.SlideshowPage__value-display > div > span"
+    ))
+)
+
+# 4. Extract and print the device ID
+device_id = device_id_element.text.strip()
+print(f"✅ Device ID: {device_id}")
+
+# 5. Keep browser open for inspection
+input("Press Enter to close browser...")
+driver.quit()
