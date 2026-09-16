@@ -1,0 +1,2 @@
+timestamp,rom,sensor_temp_c,sensor_rh,ref_temp_c,ref_rh,temp_tol,rh_tol,temp_pass,rh_pass,result,operator,notes
+2026-08-24T14:58:56,0x5657b815000000d1,24.66,54.08,24.7,49.4,5,10,Y,Y,PASS,GR,

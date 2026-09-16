@@ -44,12 +44,14 @@ def main():
         combined_df = pd.concat([old_df, new_df], ignore_index=True)
         combined_df.drop_duplicates(subset=['serial'], keep='last', inplace=True)
 
-        # --- THIS IS THE LOGIC THAT MOVES THE 'Date' COLUMN ---
         if 'Date' in combined_df.columns:
             cols = list(combined_df.columns)
-            # Move the 'Date' column to the front of the list
             cols.insert(0, cols.pop(cols.index('Date')))
             combined_df = combined_df[cols]
+        
+        # --- NEW: Remove the temporary '_ok' columns before saving ---
+        columns_to_drop = ['device_id_ok', 'water_damage_ok', 'cal_successful_ok', 'self_test_ok']
+        combined_df.drop(columns=columns_to_drop, inplace=True, errors='ignore')
         
         combined_df.to_csv(output_filename, index=False)
         

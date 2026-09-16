@@ -12,7 +12,7 @@ USERNAME = os.environ.get("EXACT_USERNAME", "govind.raj@exacttechnology.com")
 PASSWORD = os.environ.get("EXACT_PASSWORD", "Exact@2125")
 
 # --- Validation Criteria ---
-EXPECTED_FIRMWARE_VERSIONS = ["1.4.0", "2.0.0"]
+EXPECTED_FIRMWARE_VERSIONS = ["2.0.0"]
 MIN_BATTERY_VOLTAGE = 4.10
 MIN_AMBIENT_TEMP = 22.0
 MAX_AMBIENT_TEMP = 25.0

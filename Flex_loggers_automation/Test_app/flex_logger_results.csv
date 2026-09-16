@@ -1,4 +1,2 @@
-Date,serial,device_status,firmware,battery_v,ambient_temp_c,power_mode,calibration,Rework Order Number,Device ID,Water Damage,Calibration Successful,Self Test Result,device_id_ok,water_damage_ok,cal_successful_ok,self_test_ok,status,Last Updated
-2025-08-26,10001494,Sleeping,2.0.0,100.0,23.6,Probe,Already Passed,,,,,,,,,,Need Inspection,Aug 26/25 15:44:59 EST
-2025-08-26,1427,Sleeping,2.0.0,100.0,23.3,Probe,Already Passed,HQ/RO/00337,10003417.0,N,Y,Pass,0.0,1.0,1.0,1.0,Need Inspection,Aug 26/25 16:00:01 EST
-2025-08-26,10001427,Sleeping,2.0.0,100.0,23.3,Probe,Already Passed,HQ/RO/00337,10003417,N,Y,Pass,0.0,1.0,1.0,1.0,Need Inspection,Aug 26/25 16:00:01 EST
+Date,serial,Last Updated,device_status,firmware,battery_v,ambient_temp_c,power_mode,calibration,status,Rework Order Number,Device ID,Device Barcode,Self Test Result,Test Resistor LEDs On,Other Defects Found,Cloud Functional Test Result,Test result description,Probe 1,Probe 2,Probe 3,Probe 4,Signal strength (RSRP),Battery (mV),Result
+2025-08-29 09:10:30,10001427,Aug 29/25 09:00:01 EST,Active,2.0.0,100.0,0.0,Probe,Not Checked,Need Inspection,,,,,,,,,,,,,,,
